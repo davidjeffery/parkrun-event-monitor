@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T21:17:47.012962+00:00",
+  "checked_at": "2026-12-08T19:58:02.333221+00:00",
   "current_event_count": 3032,
   "events": {
     "1": {
@@ -9797,8 +9797,8 @@
     "2564": {
       "area": "Bedok Reservoir Park",
       "country": "82",
-      "lat": 1.340544,
-      "lon": 103.920588,
+      "lat": 1.33932,
+      "lon": 103.923257,
       "name": "Bedok Reservoir parkrun",
       "url": "https://www.parkrun.sg/bedokreservoir/"
     },
