@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-09T22:59:51.300170+00:00",
-  "current_event_count": 3033,
+  "checked_at": "2026-12-11T00:59:38.227068+00:00",
+  "current_event_count": 3034,
   "events": {
     "1": {
       "area": "Bushy Park, Teddington",
@@ -20793,6 +20793,14 @@
       "lon": -0.595936,
       "name": "Savill Garden junior parkrun",
       "url": "https://www.parkrun.org.uk/savillgarden-juniors/"
+    },
+    "4050": {
+      "area": "Lincoln Wetlands",
+      "country": "65",
+      "lat": -43.650893,
+      "lon": 172.496974,
+      "name": "Lincoln Wetlands parkrun",
+      "url": "https://www.parkrun.co.nz/lincolnwetlands/"
     },
     "4051": {
       "area": "Auldcathie District junior",
