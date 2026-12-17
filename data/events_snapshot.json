@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-16T18:36:24.391959+00:00",
-  "current_event_count": 3037,
+  "checked_at": "2026-12-17T14:49:24.595471+00:00",
+  "current_event_count": 3038,
   "events": {
     "1": {
       "area": "Bushy Park, Teddington",
@@ -20889,6 +20889,14 @@
       "lon": -0.026478,
       "name": "Cleethorpes Country Park junior parkrun",
       "url": "https://www.parkrun.org.uk/cleethorpescountrypark-juniors/"
+    },
+    "4065": {
+      "area": "Hokitika River",
+      "country": "65",
+      "lat": -42.719698,
+      "lon": 170.960419,
+      "name": "Hokitika River parkrun",
+      "url": "https://www.parkrun.co.nz/hokitikariver/"
     },
     "407": {
       "area": "Alice Holt Forest",
