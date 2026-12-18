@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-17T14:49:24.595471+00:00",
-  "current_event_count": 3038,
+  "checked_at": "2026-12-18T14:37:45.761728+00:00",
+  "current_event_count": 3039,
   "events": {
     "1": {
       "area": "Bushy Park, Teddington",
@@ -20897,6 +20897,14 @@
       "lon": 170.960419,
       "name": "Hokitika River parkrun",
       "url": "https://www.parkrun.co.nz/hokitikariver/"
+    },
+    "4066": {
+      "area": "Oratory Prep juniors",
+      "country": "97",
+      "lat": 51.516554,
+      "lon": -1.079715,
+      "name": "Oratory Prep junior parkrun",
+      "url": "https://www.parkrun.org.uk/oratoryprep-juniors/"
     },
     "407": {
       "area": "Alice Holt Forest",
