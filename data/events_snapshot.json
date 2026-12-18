@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-18T14:37:45.761728+00:00",
-  "current_event_count": 3039,
+  "checked_at": "2026-12-18T21:44:50.560554+00:00",
+  "current_event_count": 3041,
   "events": {
     "1": {
       "area": "Bushy Park, Teddington",
@@ -20858,6 +20858,14 @@
       "name": "Higginson Park junior parkrun",
       "url": "https://www.parkrun.org.uk/higginsonpark-juniors/"
     },
+    "4058": {
+      "area": "Bourne Wood",
+      "country": "97",
+      "lat": 52.771315,
+      "lon": -0.401161,
+      "name": "Bourne Wood parkrun",
+      "url": "https://www.parkrun.org.uk/bournewood/"
+    },
     "4059": {
       "area": "Las Sobieskiego",
       "country": "74",
@@ -20905,6 +20913,14 @@
       "lon": -1.079715,
       "name": "Oratory Prep junior parkrun",
       "url": "https://www.parkrun.org.uk/oratoryprep-juniors/"
+    },
+    "4068": {
+      "area": "Vik",
+      "country": "67",
+      "lat": 61.080202,
+      "lon": 6.575042,
+      "name": "Vik parkrun",
+      "url": "https://www.parkrun.no/vik/"
     },
     "407": {
       "area": "Alice Holt Forest",
