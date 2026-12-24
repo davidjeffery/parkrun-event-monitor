@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-23T15:26:49.941191+00:00",
-  "current_event_count": 3041,
+  "checked_at": "2026-12-24T15:20:33.022731+00:00",
+  "current_event_count": 3042,
   "events": {
     "1": {
       "area": "Bushy Park, Teddington",
@@ -20929,6 +20929,14 @@
       "lon": -0.836903,
       "name": "Alice Holt parkrun",
       "url": "https://www.parkrun.org.uk/aliceholt/"
+    },
+    "4072": {
+      "area": "Island Reserve",
+      "country": "65",
+      "lat": -38.190339,
+      "lon": 175.203271,
+      "name": "Island Reserve parkrun",
+      "url": "https://www.parkrun.co.nz/islandreserve/"
     },
     "408": {
       "area": "Huddle Park Golf and Recreation",
