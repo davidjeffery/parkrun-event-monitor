@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-31T15:55:46.912264+00:00",
-  "current_event_count": 3042,
+  "checked_at": "2027-01-01T16:17:47.283532+00:00",
+  "current_event_count": 3044,
   "events": {
     "1": {
       "area": "Bushy Park, Teddington",
@@ -20890,6 +20890,14 @@
       "name": "Victoria Park junior parkrun, Malvern",
       "url": "https://www.parkrun.org.uk/victoriaparkmalvern-juniors/"
     },
+    "4062": {
+      "area": "Ilmpark",
+      "country": "32",
+      "lat": 50.966885,
+      "lon": 11.341816,
+      "name": "Ilmpark parkrun",
+      "url": "https://www.parkrun.com.de/ilmpark/"
+    },
     "4064": {
       "area": "Cleethorpes Country Park juniors",
       "country": "97",
@@ -20937,6 +20945,14 @@
       "lon": 175.203271,
       "name": "Island Reserve parkrun",
       "url": "https://www.parkrun.co.nz/islandreserve/"
+    },
+    "4078": {
+      "area": "Nishikyogoku Sogo Undo Koen",
+      "country": "46",
+      "lat": 34.994104,
+      "lon": 135.715647,
+      "name": "Nishikyogoku Sogo Undo Koen parkrun",
+      "url": "https://www.parkrun.jp/nishikyogokusogoundokoen/"
     },
     "408": {
       "area": "Huddle Park Golf and Recreation",
